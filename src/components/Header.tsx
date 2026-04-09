@@ -61,17 +61,6 @@ export default function Header({
 
           <div className="flex items-center rounded-lg border border-[var(--border)] overflow-hidden text-sm">
             <button
-              onClick={() => setLocale("en")}
-              className={`px-2.5 py-1 transition-colors flex items-center gap-1.5 ${
-                locale === "en"
-                  ? "bg-[var(--accent)] text-white"
-                  : "text-[var(--muted)] hover:text-[var(--foreground)]"
-              }`}
-            >
-              <span className="text-sm leading-none">🇬🇧</span>
-              EN
-            </button>
-            <button
               onClick={() => setLocale("es")}
               className={`px-2.5 py-1 transition-colors flex items-center gap-1.5 ${
                 locale === "es"
@@ -81,6 +70,17 @@ export default function Header({
             >
               <span className="text-sm leading-none">🇦🇷</span>
               ES
+            </button>
+            <button
+              onClick={() => setLocale("en")}
+              className={`px-2.5 py-1 transition-colors flex items-center gap-1.5 ${
+                locale === "en"
+                  ? "bg-[var(--accent)] text-white"
+                  : "text-[var(--muted)] hover:text-[var(--foreground)]"
+              }`}
+            >
+              <span className="text-sm leading-none">🇬🇧</span>
+              EN
             </button>
           </div>
         </div>

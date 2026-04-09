@@ -16,11 +16,11 @@ function detectLocale(): Locale {
   if (typeof navigator !== "undefined" && navigator.language?.startsWith("es")) {
     return "es";
   }
-  return "en";
+  return "es";
 }
 
 export function useLocale() {
-  const [locale, setLocaleState] = useState<Locale>("en");
+  const [locale, setLocaleState] = useState<Locale>("es");
   const [isLoaded, setIsLoaded] = useState(false);
 
   useEffect(() => {
